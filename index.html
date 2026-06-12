@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Toldos y Eventos Mar y Sol: alquiler de toldos, bodas, bartender, catering, decoración, sonido y mobiliario para eventos en Lima.">
+  <title>Toldos & Eventos Mar y Sol</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="topbar">
+    <p>Atención en Lima y alrededores · Cotizaciones sin compromiso</p>
+    <a href="tel:+51999999999">+51 999 999 999</a>
+  </div>
+
+  <header class="header" id="inicio">
+    <a href="#inicio" class="brand" aria-label="Ir al inicio">
+      <span class="brand-mark">MS</span>
+      <span class="brand-text">
+        <strong>Mar y Sol</strong>
+        <small>Toldos & Eventos</small>
+      </span>
+    </a>
+
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav" id="nav">
+      <a href="#servicios">Servicios</a>
+      <a href="#catalogo">Catálogo</a>
+      <a href="#paquetes">Paquetes</a>
+      <a href="#cotizador">Cotizar</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+
+    <button class="cart-button" id="cartButton" aria-label="Abrir carrito">
+      <span>Carrito</span>
+      <span class="cart-count" id="cartCount">0</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-light hero-light-one"></div>
+      <div class="hero-light hero-light-two"></div>
+
+      <div class="hero-content reveal">
+        <span class="eyebrow">Celebraciones que dejan huella</span>
+        <h1>Tu evento perfecto, <em>de principio a fin.</em></h1>
+        <p>
+          Toldos, bodas, bartender, catering, decoración, sonido, iluminación
+          y todo lo necesario para convertir una fecha especial en un gran recuerdo.
+        </p>
+        <div class="hero-actions">
+          <a href="#catalogo" class="btn btn-gold">Ver servicios</a>
+          <a href="#cotizador" class="btn btn-outline">Cotizar mi evento</a>
+        </div>
+        <div class="hero-benefits">
+          <span>✓ Montaje profesional</span>
+          <span>✓ Precios en soles</span>
+          <span>✓ Pago seguro</span>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="gold-frame">
+          <div class="event-stage">
+            <div class="moon"></div>
+            <div class="tent">
+              <div class="tent-roof"></div>
+              <div class="tent-leg leg-1"></div>
+              <div class="tent-leg leg-2"></div>
+              <div class="tent-leg leg-3"></div>
+              <div class="tent-leg leg-4"></div>
+              <div class="lights">
+                <i></i><i></i><i></i><i></i><i></i><i></i>
+              </div>
+              <div class="table table-one"></div>
+              <div class="table table-two"></div>
+              <div class="table table-three"></div>
+            </div>
+          </div>
+        </div>
+        <div class="floating-card">
+          <small>Eventos desde</small>
+          <strong>S/ 350</strong>
+          <span>Reserva con adelanto</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <div><strong>8+</strong><span>Años de experiencia</span></div>
+      <div><strong>450+</strong><span>Eventos realizados</span></div>
+      <div><strong>100%</strong><span>Atención personalizada</span></div>
+      <div><strong>24/7</strong><span>Consultas por WhatsApp</span></div>
+    </section>
+
+    <section class="section services" id="servicios">
+      <div class="section-heading reveal">
+        <span class="eyebrow">Todo en un solo lugar</span>
+        <h2>Servicios para cada tipo de evento</h2>
+        <p>Nos encargamos del montaje, la ambientación y los detalles para que tú solo disfrutes.</p>
+      </div>
+
+      <div class="service-grid">
+        <article class="service-card reveal">
+          <span class="service-number">01</span>
+          <div class="service-icon">⌂</div>
+          <h3>Toldos y estructuras</h3>
+          <p>Toldos piramidales, árabes, transparentes, impermeables y estructuras para eventos pequeños o grandes.</p>
+          <a href="#catalogo" data-filter-link="toldos">Ver opciones →</a>
+        </article>
+        <article class="service-card reveal">
+          <span class="service-number">02</span>
+          <div class="service-icon">♡</div>
+          <h3>Bodas y celebraciones</h3>
+          <p>Decoración, mesa principal, arco floral, pista de baile, iluminación y coordinación para bodas.</p>
+          <a href="#catalogo" data-filter-link="bodas">Ver opciones →</a>
+        </article>
+        <article class="service-card reveal">
+          <span class="service-number">03</span>
+          <div class="service-icon">♢</div>
+          <h3>Barra y bartender</h3>
+          <p>Bartenders, barra móvil, cristalería, insumos y carta de cócteles personalizada para tus invitados.</p>
+          <a href="#catalogo" data-filter-link="gastronomia">Ver opciones →</a>
+        </article>
+        <article class="service-card reveal">
+          <span class="service-number">04</span>
+          <div class="service-icon">♫</div>
+          <h3>Sonido e iluminación</h3>
+          <p>DJ, parlantes, micrófonos, luces LED, luces robóticas y efectos para crear el ambiente ideal.</p>
+          <a href="#catalogo" data-filter-link="produccion">Ver opciones →</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section catalog" id="catalogo">
+      <div class="section-heading section-heading-row reveal">
+        <div>
+          <span class="eyebrow">Catálogo</span>
+          <h2>Elige lo que necesita tu evento</h2>
+        </div>
+        <p>Precios referenciales. El costo final puede variar según fecha, distrito, duración y cantidad.</p>
+      </div>
+
+      <div class="filters reveal" id="filters">
+        <button class="filter active" data-filter="all">Todos</button>
+        <button class="filter" data-filter="toldos">Toldos</button>
+        <button class="filter" data-filter="bodas">Bodas</button>
+        <button class="filter" data-filter="gastronomia">Bar y catering</button>
+        <button class="filter" data-filter="produccion">Producción</button>
+        <button class="filter" data-filter="mobiliario">Mobiliario</button>
+      </div>
+
+      <div class="product-grid" id="productGrid">
+        <article class="product-card reveal" data-category="toldos">
+          <div class="product-visual visual-tent-small">
+            <span class="product-badge">Más pedido</span>
+            <div class="mini-tent"></div>
+          </div>
+          <div class="product-info">
+            <small>Toldos</small>
+            <h3>Toldo piramidal 3 × 3 m</h3>
+            <p>Ideal para reuniones, cumpleaños, ferias y zonas de atención.</p>
+            <ul><li>Lona impermeable</li><li>Montaje y desmontaje</li><li>Capacidad aprox. 15 personas</li></ul>
+            <div class="product-bottom">
+              <div><span>Desde</span><strong>S/ 180</strong></div>
+              <button class="add-cart" data-id="1" data-name="Toldo piramidal 3 × 3 m" data-price="180">Agregar</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="toldos">
+          <div class="product-visual visual-tent-large">
+            <div class="mini-tent large"></div>
+          </div>
+          <div class="product-info">
+            <small>Toldos</small>
+            <h3>Toldo para evento 6 × 4 m</h3>
+            <p>Espacio amplio para mesas, buffet, pista o ceremonia.</p>
+            <ul><li>Estructura reforzada</li><li>Cortinas laterales opcionales</li><li>Capacidad aprox. 40 personas</li></ul>
+            <div class="product-bottom">
+              <div><span>Desde</span><strong>S/ 380</strong></div>
+              <button class="add-cart" data-id="2" data-name="Toldo para evento 6 × 4 m" data-price="380">Agregar</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="bodas">
+          <div class="product-visual visual-wedding">
+            <span class="product-badge">Elegante</span>
+            <div class="wedding-arch"></div>
+          </div>
+          <div class="product-info">
+            <small>Bodas</small>
+            <h3>Decoración de ceremonia</h3>
+            <p>Ambientación elegante para ceremonia civil o religiosa.</p>
+            <ul><li>Arco decorativo</li><li>Camino y arreglos florales</li><li>Mesa de novios</li></ul>
+            <div class="product-bottom">
+              <div><span>Desde</span><strong>S/ 1,200</strong></div>
+              <button class="add-cart" data-id="3" data-name="Decoración de ceremonia" data-price="1200">Agregar</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="gastronomia">
+          <div class="product-visual visual-bar">
+            <div class="bar-counter"><i></i><i></i><i></i></div>
+          </div>
+          <div class="product-info">
+            <small>Bar y catering</small>
+            <h3>Bartender profesional</h3>
+            <p>Servicio de bartender para atender y sorprender a tus invitados.</p>
+            <ul><li>4 horas de atención</li><li>Utensilios incluidos</li><li>Hasta 50 invitados</li></ul>
+            <div class="product-bottom">
+              <div><span>Desde</span><strong>S/ 350</strong></div>
+              <button class="add-cart" data-id="4" data-name="Bartender profesional" data-price="350">Agregar</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="gastronomia">
+          <div class="product-visual visual-catering">
+            <div class="plate"><span></span></div>
+          </div>
+          <div class="product-info">
+            <small>Bar y catering</small>
+            <h3>Catering por persona</h3>
+            <p>Menú para cumpleaños, bodas, reuniones corporativas y aniversarios.</p>
+            <ul><li>Entrada y plato de fondo</li><li>Menaje básico</li><li>Personal de atención</li></ul>
+            <div class="product-bottom">
+              <div><span>Desde</span><strong>S/ 45</strong></div>
+              <button class="add-cart" data-id="5" data-name="Catering por persona" data-price="45">Agregar</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="produccion">
+          <div class="product-visual visual-dj">
+            <div class="speaker"><i></i><i></i></div>
+            <div class="music-note">♪</div>
+          </div>
+          <div class="product-info">
+            <small>Producción</small>
+            <h3>DJ, sonido e iluminación</h3>
+            <p>Paquete para animar la celebración con sonido e iluminación profesional.</p>
+            <ul><li>DJ por 5 horas</li><li>2 parlantes y consola</li><li>Luces LED y micrófono</li></ul>
+            <div class="product-bottom">
+              <div><span>Desde</span><strong>S/ 950</strong></div>
+              <button class="add-cart" data-id="6" data-name="DJ, sonido e iluminación" data-price="950">Agregar</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="mobiliario">
+          <div class="product-visual visual-furniture">
+            <div class="chair chair-one"></div>
+            <div class="chair chair-two"></div>
+            <div class="round-table"></div>
+          </div>
+          <div class="product-info">
+            <small>Mobiliario</small>
+            <h3>Mesa vestida + 10 sillas</h3>
+            <p>Set completo para organizar cómodamente a tus invitados.</p>
+            <ul><li>Mesa redonda o rectangular</li><li>Mantel y cubremantel</li><li>Sillas con lazo</li></ul>
+            <div class="product-bottom">
+              <div><span>Desde</span><strong>S/ 120</strong></div>
+              <button class="add-cart" data-id="7" data-name="Mesa vestida + 10 sillas" data-price="120">Agregar</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="produccion">
+          <div class="product-visual visual-photo">
+            <div class="camera"><span></span></div>
+          </div>
+          <div class="product-info">
+            <small>Producción</small>
+            <h3>Fotografía y video</h3>
+            <p>Cobertura profesional para conservar los mejores momentos del evento.</p>
+            <ul><li>4 horas de cobertura</li><li>Fotos editadas en digital</li><li>Video resumen</li></ul>
+            <div class="product-bottom">
+              <div><span>Desde</span><strong>S/ 850</strong></div>
+              <button class="add-cart" data-id="8" data-name="Fotografía y video" data-price="850">Agregar</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section packages" id="paquetes">
+      <div class="section-heading reveal">
+        <span class="eyebrow">Paquetes recomendados</span>
+        <h2>Soluciones completas y fáciles de contratar</h2>
+      </div>
+
+      <div class="package-grid">
+        <article class="package-card reveal">
+          <span class="package-label">Reunión</span>
+          <h3>Paquete Esencial</h3>
+          <div class="package-price"><small>Desde</small><strong>S/ 790</strong></div>
+          <ul>
+            <li>Toldo 6 × 4 m</li>
+            <li>3 mesas y 30 sillas</li>
+            <li>Decoración básica</li>
+            <li>Transporte en zona seleccionada</li>
+          </ul>
+          <button class="btn btn-outline package-add" data-id="101" data-name="Paquete Esencial" data-price="790">Agregar al carrito</button>
+        </article>
+
+        <article class="package-card featured reveal">
+          <span class="package-label">Más elegido</span>
+          <h3>Paquete Celebración</h3>
+          <div class="package-price"><small>Desde</small><strong>S/ 2,450</strong></div>
+          <ul>
+            <li>Toldo decorado para 60 personas</li>
+            <li>Mesas, sillas y mantelería</li>
+            <li>DJ, sonido e iluminación</li>
+            <li>Bartender por 4 horas</li>
+            <li>Mesa principal decorada</li>
+          </ul>
+          <button class="btn btn-gold package-add" data-id="102" data-name="Paquete Celebración" data-price="2450">Agregar al carrito</button>
+        </article>
+
+        <article class="package-card reveal">
+          <span class="package-label">Boda</span>
+          <h3>Paquete Boda Dorada</h3>
+          <div class="package-price"><small>Desde</small><strong>S/ 5,900</strong></div>
+          <ul>
+            <li>Toldo elegante para 100 personas</li>
+            <li>Decoración de ceremonia y recepción</li>
+            <li>DJ, sonido, luces y pista</li>
+            <li>Bartender y barra móvil</li>
+            <li>Coordinación durante el evento</li>
+          </ul>
+          <button class="btn btn-outline package-add" data-id="103" data-name="Paquete Boda Dorada" data-price="5900">Agregar al carrito</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="section quote-section" id="cotizador">
+      <div class="quote-copy reveal">
+        <span class="eyebrow">Cotizador rápido</span>
+        <h2>Obtén un precio estimado para tu evento</h2>
+        <p>
+          Completa los datos y te mostraremos una referencia inmediata. Después
+          podremos confirmar disponibilidad, transporte, montaje y personalización.
+        </p>
+
+        <div class="quote-features">
+          <div><span>01</span><p><strong>Elige tu evento</strong>Indica el tipo de celebración y la cantidad de invitados.</p></div>
+          <div><span>02</span><p><strong>Agrega servicios</strong>Selecciona toldo, barra, catering, DJ, decoración y más.</p></div>
+          <div><span>03</span><p><strong>Reserva</strong>Separa la fecha con un adelanto y coordina los detalles.</p></div>
+        </div>
+      </div>
+
+      <form class="quote-form reveal" id="quoteForm">
+        <div class="form-row">
+          <label>Tipo de evento
+            <select id="eventType" required>
+              <option value="cumpleanos">Cumpleaños</option>
+              <option value="boda">Boda</option>
+              <option value="corporativo">Evento corporativo</option>
+              <option value="graduacion">Graduación</option>
+              <option value="babyshower">Baby shower</option>
+              <option value="otro">Otro evento</option>
+            </select>
+          </label>
+          <label>Número de invitados
+            <input type="number" id="guestCount" min="10" max="500" value="50" required>
+          </label>
+        </div>
+
+        <div class="form-row">
+          <label>Fecha del evento
+            <input type="date" id="eventDate" required>
+          </label>
+          <label>Distrito
+            <select id="district" required>
+              <option value="0">Lima centro</option>
+              <option value="40">La Molina / Ate</option>
+              <option value="60">Cieneguilla / Chaclacayo</option>
+              <option value="70">Lima norte</option>
+              <option value="70">Lima sur</option>
+              <option value="90">Callao</option>
+              <option value="120">Otro distrito</option>
+            </select>
+          </label>
+        </div>
+
+        <fieldset>
+          <legend>Servicios adicionales</legend>
+          <div class="check-grid">
+            <label class="check-option"><input type="checkbox" name="extra" value="380"><span>Toldo principal</span><b>+ S/ 380</b></label>
+            <label class="check-option"><input type="checkbox" name="extra" value="350"><span>Bartender</span><b>+ S/ 350</b></label>
+            <label class="check-option"><input type="checkbox" name="extra" value="950"><span>DJ y sonido</span><b>+ S/ 950</b></label>
+            <label class="check-option"><input type="checkbox" name="extra" value="1200"><span>Decoración</span><b>+ S/ 1,200</b></label>
+            <label class="check-option"><input type="checkbox" name="extra" value="850"><span>Foto y video</span><b>+ S/ 850</b></label>
+            <label class="check-option"><input type="checkbox" name="extra" value="600"><span>Iluminación extra</span><b>+ S/ 600</b></label>
+          </div>
+        </fieldset>
+
+        <div class="estimate-box">
+          <div>
+            <span>Precio estimado</span>
+            <small>Incluye costo base y servicios seleccionados</small>
+          </div>
+          <strong id="estimatePrice">S/ 1,100</strong>
+        </div>
+
+        <button type="submit" class="btn btn-gold btn-full">Solicitar cotización</button>
+        <p class="form-note">* Precio referencial, no constituye una reserva confirmada.</p>
+      </form>
+    </section>
+
+    <section class="section testimonials">
+      <div class="section-heading reveal">
+        <span class="eyebrow">Experiencias</span>
+        <h2>Clientes que celebraron con nosotros</h2>
+      </div>
+      <div class="testimonial-grid">
+        <blockquote class="reveal">
+          <span>★★★★★</span>
+          <p>“El toldo, las mesas y la decoración quedaron muy bonitos. Llegaron temprano y dejaron todo listo antes de que llegaran los invitados.”</p>
+          <footer><strong>Camila R.</strong><small>Cumpleaños · La Molina</small></footer>
+        </blockquote>
+        <blockquote class="reveal">
+          <span>★★★★★</span>
+          <p>“Contratamos el paquete de boda y nos ayudaron con cada detalle. La barra y la iluminación fueron de lo mejor de la noche.”</p>
+          <footer><strong>Andrea y Luis</strong><small>Boda · Cieneguilla</small></footer>
+        </blockquote>
+        <blockquote class="reveal">
+          <span>★★★★★</span>
+          <p>“Buena atención y precios claros. El servicio de sonido funcionó perfecto para nuestro evento de empresa.”</p>
+          <footer><strong>Marco T.</strong><small>Evento corporativo · Surco</small></footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <section class="cta-section" id="contacto">
+      <div class="reveal">
+        <span class="eyebrow">¿Tienes una fecha en mente?</span>
+        <h2>Conversemos sobre tu próximo evento</h2>
+        <p>Cuéntanos qué necesitas y preparemos una propuesta a tu medida.</p>
+      </div>
+      <div class="cta-actions reveal">
+        <a class="btn btn-gold" href="https://wa.me/51999999999?text=Hola%2C%20quiero%20cotizar%20un%20evento" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+        <a class="btn btn-outline" href="mailto:ventas@marysoleventos.pe">Enviar correo</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-brand">
+      <a href="#inicio" class="brand">
+        <span class="brand-mark">MS</span>
+        <span class="brand-text"><strong>Mar y Sol</strong><small>Toldos & Eventos</small></span>
+      </a>
+      <p>Organizamos celebraciones con estilo, seguridad y atención personalizada.</p>
+    </div>
+    <div>
+      <h4>Servicios</h4>
+      <a href="#catalogo">Toldos</a>
+      <a href="#catalogo">Bodas</a>
+      <a href="#catalogo">Bartender</a>
+      <a href="#catalogo">Catering</a>
+    </div>
+    <div>
+      <h4>Información</h4>
+      <a href="#paquetes">Paquetes</a>
+      <a href="#cotizador">Cotizador</a>
+      <a href="#contacto">Contacto</a>
+      <a href="#">Términos y condiciones</a>
+    </div>
+    <div>
+      <h4>Contacto</h4>
+      <p>+51 999 999 999</p>
+      <p>ventas@marysoleventos.pe</p>
+      <p>Lima, Perú</p>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="currentYear"></span> Toldos & Eventos Mar y Sol. Todos los derechos reservados.</p>
+      <p>Precios mostrados únicamente como referencia.</p>
+    </div>
+  </footer>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+    <div class="cart-header">
+      <div><small>Tu selección</small><h2>Carrito</h2></div>
+      <button id="closeCart" aria-label="Cerrar carrito">×</button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-empty" id="cartEmpty">
+      <span>MS</span>
+      <h3>Tu carrito está vacío</h3>
+      <p>Agrega servicios o paquetes para comenzar tu reserva.</p>
+    </div>
+    <div class="cart-summary" id="cartSummary">
+      <div><span>Subtotal</span><strong id="cartSubtotal">S/ 0</strong></div>
+      <div><span>Reserva sugerida (30%)</span><strong id="reservationAmount">S/ 0</strong></div>
+      <button class="btn btn-gold btn-full" id="checkoutButton">Continuar al pago</button>
+      <small>El pago mostrado es una demostración y no realiza cobros reales.</small>
+    </div>
+  </aside>
+  <div class="overlay" id="overlay"></div>
+
+  <div class="modal" id="checkoutModal" aria-hidden="true">
+    <div class="modal-card">
+      <button class="modal-close" id="closeCheckout" aria-label="Cerrar">×</button>
+      <div class="modal-heading">
+        <span class="eyebrow">Reserva online</span>
+        <h2>Completa tus datos</h2>
+        <p>Selecciona un método de pago para simular la reserva.</p>
+      </div>
+
+      <div class="checkout-layout">
+        <form id="paymentForm">
+          <div class="form-row">
+            <label>Nombre completo<input id="customerName" type="text" required placeholder="Tu nombre"></label>
+            <label>Celular<input id="customerPhone" type="tel" required placeholder="999 999 999"></label>
+          </div>
+          <label>Correo electrónico<input id="customerEmail" type="email" required placeholder="correo@ejemplo.com"></label>
+
+          <div class="payment-tabs">
+            <button type="button" class="payment-tab active" data-method="yape">Yape</button>
+            <button type="button" class="payment-tab" data-method="card">Tarjeta</button>
+            <button type="button" class="payment-tab" data-method="transfer">Transferencia</button>
+          </div>
+
+          <div class="payment-panel active" id="panel-yape">
+            <div class="yape-box">
+              <div class="qr-demo">
+                <div class="qr-grid" id="qrGrid"></div>
+                <span>DEMO</span>
+              </div>
+              <div>
+                <h3>Paga con Yape</h3>
+                <p>Escanea el código o yapea al número:</p>
+                <strong>999 999 999</strong>
+                <small>A nombre de Mar y Sol Eventos</small>
+              </div>
+            </div>
+            <label>Código de operación<input type="text" id="yapeCode" placeholder="Ejemplo: 12345678"></label>
+          </div>
+
+          <div class="payment-panel" id="panel-card">
+            <label>Número de tarjeta<input type="text" id="cardNumber" maxlength="19" placeholder="0000 0000 0000 0000"></label>
+            <div class="form-row">
+              <label>Vencimiento<input type="text" id="cardExpiry" maxlength="5" placeholder="MM/AA"></label>
+              <label>CVV<input type="password" id="cardCvv" maxlength="4" placeholder="•••"></label>
+            </div>
+            <p class="secure-note">🔒 Formulario de demostración. No ingreses datos bancarios reales.</p>
+          </div>
+
+          <div class="payment-panel" id="panel-transfer">
+            <div class="bank-details">
+              <p><span>Banco</span><strong>BCP</strong></p>
+              <p><span>Cuenta</span><strong>000-0000000-0-00</strong></p>
+              <p><span>CCI</span><strong>002-000-000000000000-00</strong></p>
+              <p><span>Titular</span><strong>Mar y Sol Eventos</strong></p>
+            </div>
+            <label>Número de operación<input type="text" id="transferCode" placeholder="Número de operación"></label>
+          </div>
+
+          <button type="submit" class="btn btn-gold btn-full">
+            Simular pago de <span id="payAmount">S/ 0</span>
+          </button>
+          <p class="form-note">Esta versión no procesa pagos reales. Para producción se requiere integrar una pasarela autorizada.</p>
+        </form>
+
+        <div class="checkout-summary">
+          <h3>Resumen de reserva</h3>
+          <div id="checkoutItems"></div>
+          <div class="checkout-total">
+            <span>Adelanto a pagar</span>
+            <strong id="checkoutTotal">S/ 0</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal success-modal" id="successModal" aria-hidden="true">
+    <div class="modal-card success-card">
+      <div class="success-icon">✓</div>
+      <span class="eyebrow">Pago simulado</span>
+      <h2>¡Solicitud registrada!</h2>
+      <p>Se generó una reserva de demostración. Un asesor deberá confirmar la fecha y el precio final.</p>
+      <div class="success-code">Código: <strong id="successCode"></strong></div>
+      <button class="btn btn-gold" id="finishButton">Finalizar</button>
+    </div>
+  </div>
+
+  <a class="whatsapp-float" href="https://wa.me/51999999999?text=Hola%2C%20quiero%20información%20sobre%20sus%20eventos" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">
+    <span>WhatsApp</span>
+  </a>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
